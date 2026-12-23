@@ -1,9 +1,9 @@
 cask "dishylink" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.1"
-  sha256 arm:   "cbc1a2d102ade511e92ca3d1abc75ac77cc2dc443dbf0b4a4dbfb77d3a3817cf",
-         intel: "4346d83f04e1625226624fd661ee11d3d2a8064340049ecaa98d0dd3bed0c0bf"
+  version "1.4.0"
+  sha256 arm:   "643a9ab063a381f0e1b34d2301b32a0452451c2c449a757c27464801a3dd3756",
+         intel: "0e30a31b3acd1bac805cc31e1b98d757b3b7adbd441d955758d2ca7a1b448196"
 
   url "https://github.com/DaveyHert/Dishylink/releases/download/v#{version}/Dishylink-#{version}-#{arch}.dmg"
   name "Dishylink"
