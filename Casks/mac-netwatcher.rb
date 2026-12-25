@@ -1,6 +1,6 @@
 cask "mac-netwatcher" do
-  version "1.1.0"
-  sha256 "6a6dabbf64e61cc8e728f5b6fa957c6479e0a2a8a02e1115784b16d222ef9fc2"
+  version "1.2.0"
+  sha256 "6e5d67b98c69abd0c43be934a552e2b2c1ba97febd6296647959e26a4b0ef140"
 
   url "https://github.com/seupedro/mac-netwatcher/releases/download/v#{version}/mac-netwatcher-#{version}.zip"
   name "Mac Netwatcher"
